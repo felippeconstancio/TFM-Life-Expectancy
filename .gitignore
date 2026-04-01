@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+  
+# Ficheiros do outro trabalho (e-commerce / America Latina)  
+datos_carritos_abandonados.csv  
+datos_sesiones.csv  
+datos_transacciones.csv  
+resumen_kpis_dashboard.csv  
+df_final_integrado.csv  
+RESUMEN_df_final.txt  
+death_rate_from_suicides_gho.csv  
+homicide_rate_unodc.csv  
+public_healthcare_spending_share_gdp.csv  
+plantilla_kpis_TFM.ipynb  
+taller_kpis.ipynb  
+trabajofinal4.ipynb  
+Pipeline Modelo.md  
+.DS_Store 
+MANUAL_ESTUDIANTE.md  
+anaconda_projects/  
+dl_workshop/ 
