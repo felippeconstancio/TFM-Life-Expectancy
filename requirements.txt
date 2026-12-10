@@ -1,0 +1,25 @@
+# Entorno notebook
+jupyterlab==4.2.5
+notebook==7.2.2
+ipykernel==6.29.5
+
+# Base de análisis
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+openpyxl==3.1.5
+
+# Visualización
+matplotlib==3.9.2
+seaborn==0.13.2
+plotly==5.24.1
+
+# Modelado
+scikit-learn==1.5.2
+shap==0.46.0
+statsmodels==0.14.4
+
+
+# Nota:
+# `tkinter`, `pathlib`, `warnings`, `os`, `io` y `sys` son parte de la librería
+# estándar de Python y no se instalan desde este archivo.
