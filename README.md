@@ -15,7 +15,7 @@ La versión final consolidada del proyecto la publicó Judith en [judithbiosca/w
 ### Contribución de Felippe Constancio
 
 - Limpieza e integración de los datasets de cobertura vacunal y esperanza de vida. Esto incluye la exclusión de agregados regionales, el filtro temporal 2000–2019, la selección de MCV1, Pol3 y DTP3 y la imputación de nulos.
-- Construcción de las variables derivadas mediante PCA: el componente de cobertura vacunal (95,5 % de varianza explicada) y el componente de mortalidad infecciosa (`Infectious_mortality_PC1`). Ver `EDA_Vacunas_PCA.ipynb`.
+- Participación, junto con el equipo, en el diseño, la implementación y la interpretación del PCA que genera las variables derivadas: el componente de cobertura vacunal (95,5 % de varianza explicada) y el componente de mortalidad infecciosa (`Infectious_mortality_PC1`). Ver `EDA_Vacunas_PCA.ipynb`.
 - Regresiones OLS global y por cluster con diagnóstico de multicolinealidad (VIF) y una comparación entre el modelo completo y el reducido. Ver `Regresiones_global_y_por_cluster.ipynb`.
 
 ## Pregunta de investigación
